@@ -1,3 +1,4 @@
+![Data Warehouse Project](assets/cover.svg)
 
 # Data Warehouse Project
 
